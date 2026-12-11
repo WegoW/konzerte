@@ -2206,6 +2206,21 @@
  },
  {
   "t": "Leverkusener Jazztage",
+  "a": "Francesca Tandoi",
+  "y": 2026,
+  "ch": "3Sat",
+  "min": 59,
+  "gb": 2.36,
+  "url": "https://nrodlzdf-a.akamaihd.net/none/3sat/26/12/261207_francesca_tandoi_leverkusener_jazztage_2026_musik/1/261207_francesca_tandoi_leverkusener_jazztage_2026_musik_6660k_p37v17.mp4",
+  "web": "https://www.3sat.de/kultur/musik/francesca-tandoi-leverkusener-jazztage-2026-104.html",
+  "cat": "Modern & Fusion",
+  "fn": "Francesca Tandoi - Leverkusener Jazztage (2026).mp4",
+  "col": false,
+  "added": "2026-12-11",
+  "id": 147
+ },
+ {
+  "t": "Leverkusener Jazztage",
   "a": "Hattler",
   "y": 2025,
   "ch": "WDR",
@@ -2217,7 +2232,7 @@
   "fn": "Hattler - Leverkusener Jazztage (2025).mp4",
   "col": true,
   "added": "2026-11-15",
-  "id": 147
+  "id": 148
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2232,7 +2247,7 @@
   "fn": "Jakob Manz feat. Kinga Głyk - Leverkusener Jazztage (2026).mp4",
   "col": false,
   "added": "2026-12-04",
-  "id": 148
+  "id": 149
  },
  {
   "t": "Konzert in Paris",
@@ -2247,7 +2262,7 @@
   "fn": "Jamiroquai - Konzert in Paris (2017).mp4",
   "col": false,
   "added": "",
-  "id": 149
+  "id": 150
  },
  {
   "t": "Live in Verona",
@@ -2262,7 +2277,7 @@
   "fn": "Jamiroquai - Live in Verona (2017).mp4",
   "col": true,
   "added": "",
-  "id": 150
+  "id": 151
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2277,7 +2292,7 @@
   "fn": "Jazz Sabbath - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 151
+  "id": 152
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2292,7 +2307,7 @@
   "fn": "Kokoroko - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 152
+  "id": 153
  },
  {
   "t": "Jazzwoche Burghausen",
@@ -2307,7 +2322,7 @@
   "fn": "Latvian Radio Big Band feat. Randy Brecker - Jazzwoche Burghausen (2018).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 153
+  "id": 154
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2322,7 +2337,7 @@
   "fn": "Lawrence - Leverkusener Jazztage (2025).mp4",
   "col": true,
   "added": "2026-11-15",
-  "id": 154
+  "id": 155
  },
  {
   "t": "Jazz Baltica",
@@ -2337,7 +2352,7 @@
   "fn": "Les Égarés - Jazz Baltica (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 155
+  "id": 156
  },
  {
   "t": "Bardentreffen",
@@ -2352,7 +2367,7 @@
   "fn": "London Afrobeat Collective - Bardentreffen (2023).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 156
+  "id": 157
  },
  {
   "t": "Rebel Heart Tour",
@@ -2367,7 +2382,7 @@
   "fn": "Madonna - Rebel Heart Tour (2015).mp4",
   "col": false,
   "added": "",
-  "id": 157
+  "id": 158
  },
  {
   "t": "The MDNA Tour",
@@ -2382,7 +2397,7 @@
   "fn": "Madonna - The MDNA Tour (2012).mp4",
   "col": false,
   "added": "",
-  "id": 158
+  "id": 159
  },
  {
   "t": "Jazz Baltica",
@@ -2397,7 +2412,7 @@
   "fn": "Mare Nostrum - Jazz Baltica (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 159
+  "id": 160
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2412,7 +2427,7 @@
   "fn": "Matthew Whitaker - Leverkusener Jazztage (2023).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 160
+  "id": 161
  },
  {
   "t": "In Concert, Paris Odéon",
@@ -2427,7 +2442,7 @@
   "fn": "Melanie De Biasio - In Concert, Paris Odéon (2021).mp4",
   "col": false,
   "added": "",
-  "id": 161
+  "id": 162
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2442,7 +2457,7 @@
   "fn": "Michael Wollny Trio - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 162
+  "id": 163
  },
  {
   "t": "Baloise Session",
@@ -2457,7 +2472,7 @@
   "fn": "Nelly Furtado - Baloise Session (2017).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 163
+  "id": 164
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2472,7 +2487,7 @@
   "fn": "Nesrine - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 164
+  "id": 165
  },
  {
   "t": "Jazz Baltica",
@@ -2487,7 +2502,7 @@
   "fn": "Nils Wülker & Arne Jansen - Jazz Baltica (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 165
+  "id": 166
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2502,7 +2517,7 @@
   "fn": "Omer Klein Trio - Leverkusener Jazztage (2023).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 166
+  "id": 167
  },
  {
   "t": "Jazz Baltica",
@@ -2517,7 +2532,7 @@
   "fn": "Peter Somuah Quartet - Jazz Baltica (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 167
+  "id": 168
  },
  {
   "t": "Sign o' the Times",
@@ -2532,7 +2547,7 @@
   "fn": "Prince - Sign o' the Times (1987).mp4",
   "col": true,
   "added": "2026-11-15",
-  "id": 168
+  "id": 169
  },
  {
   "t": "Rave Un2 The Year 2000",
@@ -2547,7 +2562,7 @@
   "fn": "Prince - Rave Un2 The Year 2000 (1999).mp4",
   "col": true,
   "added": "2026-11-15",
-  "id": 169
+  "id": 170
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2562,7 +2577,7 @@
   "fn": "Quadro Nuevo - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 170
+  "id": 171
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2577,7 +2592,7 @@
   "fn": "RAH & The Ruffcats - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 171
+  "id": 172
  },
  {
   "t": "Mit der hr-Bigband",
@@ -2592,7 +2607,7 @@
   "fn": "Richard Bona - Mit der hr-Bigband (2026).mp4",
   "col": false,
   "added": "",
-  "id": 172
+  "id": 173
  },
  {
   "t": "Konzert",
@@ -2607,7 +2622,7 @@
   "fn": "Robert Randolph Band - Konzert (2023).mp4",
   "col": false,
   "added": "",
-  "id": 173
+  "id": 174
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2622,7 +2637,7 @@
   "fn": "Sharon Mansur Trio - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 174
+  "id": 175
  },
  {
   "t": "Jazz Baltica",
@@ -2637,7 +2652,7 @@
   "fn": "Shuteen Erdenebaatar Quartet - Jazz Baltica (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 175
+  "id": 176
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2652,7 +2667,7 @@
   "fn": "St. Paul & The Broken Bones - Leverkusener Jazztage (2026).mp4",
   "col": false,
   "added": "2026-11-20",
-  "id": 176
+  "id": 177
  },
  {
   "t": "Jubiläumskonzert KKL",
@@ -2667,7 +2682,7 @@
   "fn": "Stephan Eicher - Jubiläumskonzert KKL (2020).mp4",
   "col": false,
   "added": "",
-  "id": 177
+  "id": 178
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2682,7 +2697,7 @@
   "fn": "The Brand New Heavies - Leverkusener Jazztage (2026).mp4",
   "col": true,
   "added": "2026-11-27",
-  "id": 178
+  "id": 179
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2697,7 +2712,22 @@
   "fn": "Tilar - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 179
+  "id": 180
+ },
+ {
+  "t": "Leverkusener Jazztage",
+  "a": "Tingvall Trio",
+  "y": 2026,
+  "ch": "3Sat",
+  "min": 57,
+  "gb": 2.3,
+  "url": "https://nrodlzdf-a.akamaihd.net/none/3sat/26/12/261207_tingvall_trio_leverkusener_jazztage_2026_musik/1/261207_tingvall_trio_leverkusener_jazztage_2026_musik_6660k_p37v17.mp4",
+  "web": "https://www.3sat.de/kultur/musik/tingvall-trio-leverkusener-jazztage-2026-102.html",
+  "cat": "Modern & Fusion",
+  "fn": "Tingvall Trio - Leverkusener Jazztage (2026).mp4",
+  "col": false,
+  "added": "2026-12-11",
+  "id": 181
  },
  {
   "t": "Leverkusener Jazztage",
@@ -2712,7 +2742,7 @@
   "fn": "Vincent Meissner Trio - Leverkusener Jazztage (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 180
+  "id": 182
  },
  {
   "t": "Living Being",
@@ -2727,6 +2757,6 @@
   "fn": "Vincent Peirani - Living Being (2025).mp4",
   "col": false,
   "added": "2026-11-15",
-  "id": 181
+  "id": 183
  }
 ]
